@@ -1,0 +1,6 @@
+{
+  "name": "Store Staff Manager",
+  "description": "Department store worker management app with Manager, Supervisor, and Worker access, attendance, and leave/permission approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
